@@ -1,0 +1,9 @@
+[project]
+name = "death_start_cli"
+version = "0.1.0"
+description = "A CLI app that shows how to use typer, just for educational purposes and for fun."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.16.0",
+]
